@@ -1,0 +1,78 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+.nx/
+.angular/
+.turbo/
+.pnpm-store/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# Angular
+.angular/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+.eggs/
+*.egg-info/
+
+# Runtime and logs
+logs/
+*.log
+tmp/
+temp/
+*.pid
+
+# Local databases and persistent development data
+*.sqlite
+*.sqlite3
+*.db
+backups/*
+!backups/.gitkeep
+
+# Docker local data
+docker-data/
+volumes/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test and generated reports
+playwright-report/
+test-results/
+.nyc_output/
+reports/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
