@@ -76,3 +76,6 @@ reports/
 *.tfplan
 *.tfvars
 !*.tfvars.example
+
+# Local backup files
+*.backup

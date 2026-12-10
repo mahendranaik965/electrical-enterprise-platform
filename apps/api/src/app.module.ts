@@ -1,8 +1,9 @@
-﻿import { Module } from '@nestjs/common';
+import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
+import { AuthModule } from './auth/auth.module';
 import { HealthModule } from './common/health/health.module';
-import { PrismaModule } from './database/prisma.module';
 import { environmentValidationSchema } from './config/environment.validation';
+import { PrismaModule } from './database/prisma.module';
 
 @Module({
   imports: [
@@ -14,6 +15,7 @@ import { environmentValidationSchema } from './config/environment.validation';
     }),
     PrismaModule,
     HealthModule,
+    AuthModule,
   ],
 })
 export class AppModule {}
